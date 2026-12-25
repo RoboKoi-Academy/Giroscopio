@@ -1,0 +1,12 @@
+Giroscopio	KEYWORD1
+begin	KEYWORD2
+calibrar	KEYWORD2
+angulo_x	KEYWORD2
+angulo_y	KEYWORD2
+inclinado	KEYWORD2
+sacudido	KEYWORD2
+giro_z	KEYWORD2
+actualizar	KEYWORD2
+aceleracion_x	KEYWORD2
+aceleracion_y	KEYWORD2
+aceleracion_z	KEYWORD2
