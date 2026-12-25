@@ -3,6 +3,7 @@
 Libreria de RoboKoi Academy para usar el modulo **MPU6050** de manera simple :p
 
 ## Instalacion
+Ir a Releases > Giroscopio > Giroscopio.zip, luego
 Arduino IDE > Sketch > Incluir biblioteca > Añadir biblioteca .ZIP... y pickear "Giroscopio.zip".
 
 ## Conexion (Arduino UNO)
