@@ -15,6 +15,9 @@ void Giroscopio::escribir(uint8_t reg, uint8_t valor){
 bool Giroscopio::begin(uint8_t direccion){
   _dir = direccion;
   Wire.begin();
+  #if defined(WIRE_HAS_TIMEOUT)
+    Wire.setWireTimeout(3000, true); //No quedarse pegado si falla un cable
+  #endif
 
   Wire.beginTransmission(_dir);
   if (Wire.endTransmission() != 0) {     
